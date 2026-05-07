@@ -2,7 +2,7 @@
     padding: clamp(25px, 4vw, 40px) 0 0;
 
     &__text {
-        color      : var(--dark-gray);
+        color      : var(--color-gray-dark);
         font-size  : clamp(18px, calc(8px + 3vw), 28px);
         line-height: clamp(26px, calc(14px + 3vw), 34px);
         font-weight: 300;
@@ -10,7 +10,7 @@
         strong,
         b {
             font-weight: 300;
-            color      : var(--black);
+            color      : var(--color-text);
         }
     }
 

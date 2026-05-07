@@ -8,12 +8,12 @@
   width     : 100%;
 
   &__inner {
-    background   : var(--gray);
+    background   : var(--color-gray);
     border-radius: var(--radius);
     margin       : calc(var(--bs-gutter-x) * 0.5) auto;
     // margin       : 0 auto;
     padding      : clamp(15px, 4vw, 30px) clamp(15px, 4vw, 30px) clamp(10px, 4vw, 20px);
-    color        : var(--black);
+    color        : var(--color-text);
   }
 
   // &__header {
@@ -27,19 +27,19 @@
   }
 
   &__link {
-    color     : var(--black);
+    color     : var(--color-text);
     position  : relative;
     display   : inline-block;
     // overflow  : hidden;
     transition: all .3s ease .3s;
 
     &:hover:not(.dev):not(.active):not(div) {
-      color  : var(--light-blue);
+      color  : var(--color-blue-light);
       opacity: .85;
     }
 
     &.active {
-      color: var(--light-blue);
+      color: var(--color-blue-light);
     }
 
     &--contact {

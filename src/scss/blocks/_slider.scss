@@ -5,23 +5,23 @@
   // height    : 100%;
 
   @media screen and (max-width: 991px) {
-    min-height: calc(100vh - 74px);
+    min-height   : calc(100vh - 74px);
     // flex-grow : unset;
   }
 
   &__wrap {
-    border-radius         : var(--radius);
-    margin                : calc(var(--bs-gutter-x) * 0.5) auto 0;
-    padding               : 0;
-    color                 : var(--white);
-    min-height            : 100%;
-    position              : relative;
-    overflow              : hidden;
-    transition            : all .3s ease-in-out .3s;
+    border-radius: var(--radius);
+    margin       : calc(var(--bs-gutter-x) * 0.5) auto 0;
+    padding      : 0;
+    color        : var(--color-card);
+    min-height   : 100%;
+    position     : relative;
+    overflow     : hidden;
+    transition   : all .3s ease-in-out .3s;
 
     @media screen and (max-width: 991px) {
       // gap       : calc(var(--bs-gutter-x) * 0.5);
-      margin                : calc(var(--bs-gutter-x) * 0.5) auto;
+      margin       : calc(var(--bs-gutter-x) * 0.5) auto;
       // min-height: unset;
     }
   }
@@ -30,6 +30,7 @@
     height   : 100%;
     display  : flex;
     flex-grow: 1;
+    position : relative;
 
     @media screen and (max-width: 991px) {
       // height: unset;
@@ -38,7 +39,7 @@
 
   &__inner {
     padding      : clamp(30px, 4vw, 50px) clamp(20px, 4vw, 35px);
-    color        : var(--white);
+    color        : var(--color-card);
     min-height   : 100%;
     width        : 100%;
     position     : relative;
@@ -46,15 +47,15 @@
     flex         : 1 1 0;
     min-width    : 0;
     transition   : all 0.5s cubic-bezier(0.3, 0, 0.3, 0) .5s;
-    clip-path    : polygon(calc(var(--bs-gutter-x) * 2.8) 0%, 100% 0%, calc(100% - calc(var(--bs-gutter-x) * 2.8)) 100%, 0% 100%);
+    // clip-path : polygon(calc(var(--bs-gutter-x) * 2.9) 0%, 100% 0%, calc(100% - calc(var(--bs-gutter-x) * 2.9)) 100%, 0% 100%);
     margin       : 0 calc(var(--bs-gutter-x) * -1.2);
 
     &:first-child {
-      clip-path: polygon(0% 0%, 100% 0%, calc(100% - calc(var(--bs-gutter-x) * 2.8)) 100%, 0% 100%);
+      clip-path: polygon(0% 0%, 100% 0%, calc(100% - calc(var(--bs-gutter-x) * 2.9)) 100%, 0% 100%);
     }
 
     &:last-child {
-      clip-path: polygon(calc(var(--bs-gutter-x) * 2.8) 0%, 100% 0%, 100% 100%, 0% 100%);
+      clip-path: polygon(calc(var(--bs-gutter-x) * 2.9) 0%, 100% 0%, 100% 100%, 0% 100%);
     }
 
     @media screen and (max-width: 1199px) {
@@ -62,12 +63,12 @@
     }
 
     @media screen and (max-width: 991px) {
-      margin      : calc(var(--bs-gutter-x) * -0.9) 0;
-      clip-path   : polygon(0% calc(var(--bs-gutter-x) * 2), 100% 0%, 100% calc(100% - calc(var(--bs-gutter-x) * 2)), 0% 100%);
+      margin         : calc(var(--bs-gutter-x) * -0.9) 0;
+      clip-path      : polygon(0% calc(var(--bs-gutter-x) * 2), 100% 0%, 100% calc(100% - calc(var(--bs-gutter-x) * 2)), 0% 100%);
       // flex     : unset;
       // min-width   : unset;
-      min-height: unset;
-      height: 100%;
+      min-height     : unset;
+      height         : 100%;
 
       &:first-child {
         clip-path: polygon(0% 0%, 100% 0%, 100% calc(100% - calc(var(--bs-gutter-x) * 2)), 0% 100%);
@@ -79,14 +80,14 @@
     }
 
     &:hover {
-      flex: 3 1 0;
+      flex: 2 1 0;
 
       @media screen and (max-width: 1199px) {
         flex: 2 1 0;
       }
 
       @media screen and (max-width: 991px) {
-        flex     : 1 1 0;
+        flex        : 1 1 0;
         // flex-grow: 0;
       }
 
@@ -110,16 +111,16 @@
     }
 
     &:after {
-      content      : "";
-      position     : absolute;
-      left         : 0;
-      top          : 0;
-      width        : 100%;
-      height       : 100%;
-      background   : linear-gradient(to bottom, #0000005d 0%, #000000b2 50%, var(--black) 100%);
-      display      : block;
-      opacity      : .75;
-      transition   : all .3s ease-in-out .3s;
+      content   : "";
+      position  : absolute;
+      left      : 0;
+      top       : 0;
+      width     : 100%;
+      height    : 100%;
+      background: linear-gradient(to bottom, #0000005d 0%, #000000b2 50%, var(--color-text) 100%);
+      display   : block;
+      opacity   : .75;
+      transition: all .3s ease-in-out .3s;
     }
   }
 
@@ -163,7 +164,7 @@
 
   &__title {
     z-index       : 1;
-    text-shadow   : 1px 1px 1px var(--black);
+    text-shadow   : 1px 1px 1px var(--color-text);
     // width      : 20vw;
     width         : 40ch;
 
@@ -212,7 +213,7 @@
   &__btn {
     z-index    : 1;
     opacity    : 0;
-    background : var(--blue);
+    background : var(--color-blue);
     transform  : translateY(50px);
     transition : opacity 0.8s ease, transform 0.8s ease;
     will-change: transform, opacity;

@@ -5,7 +5,7 @@
     }
 
     &__icon {
-        background-color: var(--light-blue);
+        background-color: var(--color-blue-light);
         border-radius   : 50%;
         justify-content : center;
         align-items     : center;
@@ -18,7 +18,7 @@
 
     &__block {
         flex       : 0 0 auto;
-        width      : calc(33.3333% - 2rem);
+        width      : calc(50% - 2rem);
         align-items: center;
 
         @media screen and (max-width: 1199px) {

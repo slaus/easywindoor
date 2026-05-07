@@ -1,15 +1,21 @@
 :root {
-    --white     : #ffffff;
-    --black     : #0e0e0e;
-    --light-gray: #f8f8f8;
-    --gray      : #ececec;
-    --dark-gray : #878787;
-    --yellow    : #feba22;
-    --blue      : #082D53;
-    --dark-blue : #001f3f;
-    --light-blue: #1D69B7;
+    --color-card     : #ffffff;
+    --color-text     : #0e0e0e;
+    --color-gray-light: #f8f8f8;
+    --color-gray      : #ececec;
+    --color-gray-dark : #878787;
+    --color-yellow    : #feba22;
+    --color-blue-light: #1D69B7;
+    --color-blue      : #082D53;
+    --color-blue-dark : #001f3f;
 
     --radius: 20px;
-
+    --shadow: -8px 0 15px -5px rgba(0, 0, 0, 0.25);
     --move: 100px;
+    --padding-x: clamp(20px, 4vw, 35px);
+    --padding-y: clamp(4px, 2vw, 12px);
+    --padding: var(--padding-y) var(--padding-x);
+    --space: clamp(15px, 3vw, 25px);
+    --transition: all .3s ease .3s;
+    --shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }

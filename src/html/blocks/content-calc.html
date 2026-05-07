@@ -1,0 +1,541 @@
+<section class="calc mt-5">
+  <div class="container-fluid">
+    <div class="row">
+      <div
+        class="mb-4 mb-md-5 d-flex flex-column justify-content-center align-items-center gap-2 flex-md-row justify-content-md-between">
+        <h2 class="mb-0">Price calculator</h2>
+      </div>
+      <div class="calc__grid col-12 d-flex flex-column gap-3 gap-sm-4 gap-xl-5">
+        <div
+          class="calc__area d-block d-md-flex flex-column flex-md-row align-items-start gap-3 gap-sm-4 gap-xl-5 flex-wrap">
+          <div class="calc-card">
+
+            <form action="" method="post">
+              <div class="calc-header">
+                <h5 class="mb-3 text-center">Use the Quick Estimator to find out the cost of windows and doors.
+                  Save the document or кequest a quote.</h5>
+                <p class="calc-desc">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. A aliquam at consectetur
+                  doloremque esse ex in labore maxime modi natus numquam officiis pariatur praesentium
+                  quam quasi, repellendus vero. Consequuntur delectus eos impedit in necessitatibus nisi
+                  reiciendis similique sunt? Consequuntur exercitationem nemo ratione repellendus, sit
+                  voluptatem! Aperiam asperiores aut commodi eos pariatur placeat sapiente velit voluptate
+                  voluptatem. Adipisci amet aspernatur debitis, dicta doloremque ex expedita facere
+                  facilis fuga illo illum laborum minus necessitatibus nesciunt numquam officia officiis
+                  omnis quidem quisquam quos rem saepe sequi similique sit tempora ullam vel vitae?
+                  Consequuntur cupiditate dolores et expedita fuga impedit labore mollitia, perspiciatis
+                  provident quaerat quam qui similique tempora temporibus veritatis? Amet delectus, earum
+                  eligendi fugit ipsam, maxime nihil numquam odit omnis pariatur possimus quam quis,
+                  reiciendis soluta tempore?
+                </p>
+                <div class="d-flex align-items-center justify-content-between gap-3">
+                  <div class="pr-3 d-flex flex-column gap-3">
+                    <div class="calc-left-top d-flex align-items-center justify-content-between flex-wrap">
+
+                      <div class="calc-left-top-block d-flex align-items-center">
+                        <div class="input-group">
+                          <div class="form-group label-floating d-flex flex-row-reverse calc-left-top-group">
+                            <input name="sq_ft" id="sq_ft" type="number" value="200" required>
+                            <label class="control-label">Total sq.ft of windows/doors
+                              <small class="d-inline-block">*</small>
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="calc-left-top-block">
+                        <div class="input-group">
+                          <div class="form-group label-floating d-flex flex-row-reverse calc-left-top-group">
+                            <input name="windows_qty" id="windows_qty" type="number" value="10"
+                              required>
+                            <label class="control-label">Number of windows
+                              <small class="d-inline-block">*</small>
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="calc-left-top-block d-flex align-items-center">
+                        <div class="input-group">
+                          <div class="form-group label-floating d-flex flex-row-reverse calc-left-top-group">
+                            <input name="entrance_doors" id="entrance_doors" type="number"
+                              value="2">
+                            <label class="control-label">Number of Entrance doors</label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="calc-left-top-block d-flex align-items-center">
+                        <div class="input-group">
+                          <div class="form-group label-floating d-flex flex-row-reverse calc-left-top-group">
+                            <input name="patio_doors" id="patio_doors" type="number" value="1">
+                            <label class="control-label">Number of Garden/Patio doors</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div
+                      class="calc-left-bottom pr-0 pr-md-2 d-flex flex-column flex-md-row align-items-center my-3 my-md-0 gap-3">
+                      <div class="calc-left-bottom-block currency-block text-center pb-1 pb-md-0">
+                        <div class="input-group">
+                          <div class="form-group label-floating position-relative">
+                            <input name="currency" id="usd" type="radio" class="currency radio"
+                              value="0.8">
+                            <label class="control-label">US $</label>
+                          </div>
+                          <div class="form-group label-floating position-relative">
+                            <input name="currency" id="cdn" type="radio" class="currency radio" value="1"
+                              checked>
+                            <label class="control-label">CDN $</label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="calc-left-bottom-block d-flex align-items-center gap-3">
+                        <h5 id="total" class="total_price mb-0">Total</h5>
+                        <span class="align-text-top ml-1 small">**</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="calc-right">
+                    <div class="calc-right-img">
+                      <img src="assets/img/window.jpg" alt="Window">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-navigation mt-3 mb-5">
+                <ul class="calc-nav d-flex align-itemc-center justify-content-between">
+                  <li><a href="#energy" data-toggle="tab">Energy Efficiency</a></li>
+                  <li><a href="#color" data-toggle="tab">Color Options</a></li>
+                  <li><a href="#glazing" data-toggle="tab">Glazing Options</a></li>
+                  <li><a href="#soundproof" data-toggle="tab">Soundproof Options</a></li>
+                  <li><a href="#other" data-toggle="tab">Other Options</a></li>
+                </ul>
+              </div>
+
+              <div class="tab-content">
+
+                <div class="tab-pane px-5" id="energy">
+                  <div class="row">
+                    <h4 class="info-text">Energy Efficiency</h4>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="energy" id="energy-1" type="radio" class="energy radio" value="0">
+                            <label class="control-label" for="energy-1">R-3.8 Double pane glazing</label>
+                          </div>
+                          <p class="m-0 p-0">Low-E, Argon (4 - 20Ar - 4 lowE). Undergrade level.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="energy" id="energy-2" type="radio" class="energy radio"
+                              value="-0.5">
+                            <label class="control-label" for="energy-2">R-5.5 Triple-pane glazing</label>
+                          </div>
+                          <p class="m-0 p-0">Entry level. Low-E, Argon.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="energy" id="energy-3" type="radio" class="energy radio" value="0"
+                              checked>
+                            <label class="control-label" for="energy-3">R-8.1 Triple-pane glazing</label>
+                          </div>
+                          <p class="m-0 p-0">Optimal for north side rooms to keep max sun. 2Low-E, 2Argon.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="energy" id="energy-4" type="radio" class="energy radio" value="1">
+                            <label class="control-label" for="energy-4">R-8.7 Triple-pane glazing</label>
+                          </div>
+                          <p class="m-0 p-0">Optimal price/quality choice. 2Low-E, 2Argon.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="energy" id="energy-5" type="radio" class="energy radio"
+                              value="4.5">
+                            <label class="control-label" for="energy-5">R-10 Triple-pane glazing</label>
+                          </div>
+                          <p class="m-0 p-0">High-end solution.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="energy" id="energy-6" type="radio" class="energy radio"
+                              value="10">
+                            <label class="control-label" for="energy-6">R-12 Quadruple-pane glazing</label>
+                          </div>
+                          <p class="m-0 p-0">Suitable not for all type of windows and options.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tab-pane px-5" id="color">
+                  <h4 class="info-text">Color Options</h4>
+                  <div class="row">
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="color" id="color-1" type="radio" class="color radio" value="1"
+                              checked>
+                            <label class="control-label" for="color-1">White</label>
+                          </div>
+                          <p class="m-0 p-0">Standard, very good.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="color" id="color-2" type="radio" class="color radio" value="1.11">
+                            <label class="control-label" for="color-2">One side color</label>
+                          </div>
+                          <p class="m-0 p-0">One side color - common choice for coloured windows.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="color" id="color-3" type="radio" class="color radio" value="1.22">
+                            <label class="control-label" for="color-3">Two side color</label>
+                          </div>
+                          <p class="m-0 p-0">Both side coloured.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="color" id="color-4" type="radio" class="color radio" value="1.26">
+                            <label class="control-label" for="color-4">Two side color frame</label>
+                          </div>
+                          <p class="m-0 p-0">Dark frames with dark colors have some additional limitation.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="color" id="color-5" type="radio" class="color radio" value="1.21">
+                            <label class="control-label" for="color-5">Acryl Color White inside</label>
+                          </div>
+                          <p class="m-0 p-0">Top of the line solution. Acrylic Glass covered frames from outside.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="color" id="color-6" type="radio" class="color radio" value="1.32">
+                            <label class="control-label" for="color-6">Acryl Color color inside</label>
+                          </div>
+                          <p class="m-0 p-0">Top of the line solution. Acrylic Glass covered frames from outside
+                            and color surface inside.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tab-pane px-5" id="glazing">
+                  <h4 class="info-text">Glazing Options</h4>
+                  <div class="row">
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="glazing" id="glazing-1" type="radio" class="glazing radio"
+                              value="0">
+                            <label class="control-label" for="glazing-1">Double-pane regular LowE</label>
+                          </div>
+                          <p class="m-0 p-0">SHGC - 61% VTG - 80%.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="glazing" id="glazing-2" type="radio" class="glazing radio"
+                              value="0" checked>
+                            <label class="control-label" for="glazing-2">Guardian ClimaGuard North</label>
+                          </div>
+                          <p class="m-0 p-0">SHGC - 41% VTG - 72%. Very Good for North Side of house or small
+                            windows projects.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="glazing" id="glazing-3" type="radio" class="glazing radio"
+                              value="0.5">
+                            <label class="control-label" for="glazing-3">Guardian ClimaGuard EW</label>
+                          </div>
+                          <p class="m-0 p-0">SHGC - 34% VTG - 69%. Optimal for everage windows projects.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="glazing" id="glazing-4" type="radio" class="glazing radio"
+                              value="1">
+                            <label class="control-label" for="glazing-4">Guardian ClimaGuard S</label>
+                          </div>
+                          <p class="m-0 p-0">SHGC - 30% VTG - 64%. Optimal for big windows projects or South side
+                            for others.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="glazing" id="glazing-5" type="radio" class="glazing radio"
+                              value="20">
+                            <label class="control-label" for="glazing-5">Guardian SunGuard SN</label>
+                          </div>
+                          <p class="m-0 p-0">SHGC - 24% VTG - 59%. Optimal for the south side for the big windows
+                            projects.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="glazing" id="glazing-6" type="radio" class="glazing radio"
+                              value="30">
+                            <label class="control-label" for="glazing-6">Guardian SunGuard S</label>
+                          </div>
+                          <p class="m-0 p-0">SHGC -15% VTG - 42%. Requred tempered glass units. Optional color
+                            glazing (Silver, Blue, Green, Brown and etc.)</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="glazing" id="glazing-7" type="radio" class="glazing radio"
+                              value="0">
+                            <label class="control-label" for="glazing-7">Other under request</label>
+                          </div>
+                          <p class="m-0 p-0"></p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tab-pane px-5" id="soundproof">
+                  <h4 class="info-text">Soundproof Options</h4>
+                  <div class="row">
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="soundproof" id="soundproof-1" type="radio"
+                              class="soundproof radio" value="0">
+                            <label class="control-label" for="soundproof-1">STC 30</label>
+                          </div>
+                          <p class="m-0 p-0">Regular 1-7/16 (37 mm) Triple-pane Glass Units from competitors.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="soundproof" id="soundproof-2" type="radio"
+                              class="soundproof radio" value="0" checked>
+                            <label class="control-label" for="soundproof-2">STC 33</label>
+                          </div>
+                          <p class="m-0 p-0">Regular Energy Efficient 1-3/4 (44 mm) Glass Unit.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="soundproof" id="soundproof-3" type="radio"
+                              class="soundproof radio" value="0.4">
+                            <label class="control-label" for="soundproof-3">STC 35</label>
+                          </div>
+                          <p class="m-0 p-0">SoundConrol - improved 1-3/4 (44 mm) Glass Unit - optimized for
+                            Highway Noise.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="soundproof" id="soundproof-4" type="radio"
+                              class="soundproof radio" value="0.75">
+                            <label class="control-label" for="soundproof-4">STC 38</label>
+                          </div>
+                          <p class="m-0 p-0">SoundConrol+ - improved 2-1/8 (52 mm) Glass Unit - optimized for City
+                            (cars and lown mowers) and Highway Noise.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="soundproof" id="soundproof-5" type="radio"
+                              class="soundproof radio" value="1.4">
+                            <label class="control-label" for="soundproof-5">STC 40</label>
+                          </div>
+                          <p class="m-0 p-0">SoundConrol++ - improved 2-1/8 (52 mm) Glass Unit - next level for
+                            City and Highway Noise.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="soundproof" id="soundproof-6" type="radio"
+                              class="soundproof radio" value="3.4">
+                            <label class="control-label" for="soundproof-6">STC 43</label>
+                          </div>
+                          <p class="m-0 p-0">LamiUnit - improved 2-1/8 (52 mm) Glass Unit - optimized for City
+                            Noise Heavy truck and heavy equpment.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="soundproof" id="soundproof-7" type="radio"
+                              class="soundproof radio" value="1.8">
+                            <label class="control-label" for="soundproof-7">STC 40</label>
+                          </div>
+                          <p class="m-0 p-0">Airport noise second pick remover. Usefull with other.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tab-pane px-5" id="other">
+                  <h4 class="info-text">Other Options</h4>
+                  <div class="row">
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="other-1" id="other-1" type="text" class="other form-control" placeholder="%"
+                            value="">
+                            <label class="control-label" for="other-1">Hurricane glass</label>
+                          </div>
+                          <p class="m-0 p-0">% of total order.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-2">
+                      <div class="input-group">
+                        <div
+                          class="form-group label-floating w-100 d-flex align-items-center flex-column flex-md-row mb-3 mb-md-0 gap-3">
+                          <div class="calc-params">
+                            <input name="other-2" id="other-2" type="text" class="other form-control" placeholder="%"
+                              value="">
+                            <label class="control-label" for="other-2">Tempered glass</label>
+                          </div>
+                          <p class="m-0 p-0">% of total order.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+              <div class="calc-footer">
+                <div class="calc-note d-flex flex-column mt-3">
+                  <small><span>*</span> Please note, that Quick Estimator does not provide exact pricing and can not be
+                    considered to be an offer. Only officially issued quotes provide an offer.</small>
+                  <small><span>**</span> Please note, that this is a preliminary price, not an exact one.</small>
+                </div>
+
+                <div class="float-end">
+                  <input type='button' class='button btn-next my-2' name='next' value='Next' />
+                  <input type='button' class='button btn-finish my-2' name='finish'
+                    value='Request a quote' onclick="window.location.href='/request-a-quote/'" />
+                </div>
+
+                <div class="float-start">
+                  <input type='button' class='button btn-prev my-2' name='previous'
+                    value='Back' />
+                </div>
+                <div class="clearfix"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

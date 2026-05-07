@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Простая сборка</title>
+
+  @@include('blocks/styles.html')
+</head>
+<body class="service service-page is-loading">
+  
+  @@include('blocks/header.html')
+  
+  <main class="main">
+
+    @@include('blocks/preloader.html')
+    @@include('blocks/subheader-calc.html')
+    @@include('blocks/breadcrumb-calc.html')
+    @@include('blocks/section-calc.html')
+    @@include('blocks/content-calc.html')
+    
+  </main>
+  
+  @@include('blocks/footer.html')
+  
+  @@include('blocks/scripts.html')
+</body>
+</html>

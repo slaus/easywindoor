@@ -3,14 +3,14 @@
 
     &-content {
         padding      : clamp(20px, 4vw, 35px);
-        background   : var(--gray);
+        background   : var(--color-gray);
         border-radius: var(--radius);
-        color        : var(--black);
+        color        : var(--color-text);
         // white-space  : nowrap;
         flex-wrap    : wrap;
 
         a {
-            color: var(--black);
+            color: var(--color-text);
 
             &:after {
                 content     : "/";
@@ -18,7 +18,7 @@
                 align-items : center;
                 margin-left : 10px;
                 margin-right: 12px;
-                color       : var(--black);
+                color       : var(--color-text);
             }
         }
     }

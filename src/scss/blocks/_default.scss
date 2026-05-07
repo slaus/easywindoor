@@ -51,9 +51,9 @@ body.menu-open {
 		height    : 100%;
 		left      : 0;
 		top       : 0;
-		background: var(--white);
+		background: var(--color-text);
 		z-index   : 10;
-		opacity   : 0;
+		opacity   : .5;
 	}
 
 	.slider {
@@ -96,8 +96,8 @@ img {
 }
 
 .button {
-	background     : var(--light-blue);
-	color          : var(--white);
+	background     : var(--color-blue-light);
+	color          : var(--color-card);
 	padding        : clamp(10px, 2vw, 15px) clamp(20px, 4vw, 35px);
 	border-radius  : 8px;
 	backdrop-filter: blur(40px);
@@ -142,7 +142,7 @@ img {
 	width          : 45px;
 	height         : 45px;
 	border-radius  : 50%;
-	background     : var(--light-blue);
+	background     : var(--color-blue-light);
 
 	@media screen and (max-width: 767px) {
 		right : 20px;
@@ -181,8 +181,8 @@ img {
 }
 
 blockquote {
-	background   : var(--light-blue);
-	color        : var(--white);
+	background   : var(--color-blue-light);
+	color        : var(--color-card);
 	border-radius: var(--radius);
 	position     : relative;
 	transform    : translateX(clamp(-10%, 4vw, -18%));
@@ -198,7 +198,7 @@ blockquote {
 		content    : "“";
 		font-size  : clamp(4rem, calc(4rem + 4vw), 10rem);
 		font-weight: 600;
-		color      : var(--white);
+		color      : var(--color-card);
 		position   : absolute;
 		left       : clamp(20px, 4vw, 35px);
 		top        : clamp(30px, 4vw, 50px);
@@ -209,7 +209,7 @@ blockquote {
 		content    : "”";
 		font-size  : clamp(4rem, calc(4rem + 4vw), 10rem);
 		font-weight: 600;
-		color      : var(--white);
+		color      : var(--color-card);
 		position   : absolute;
 		right      : clamp(20px, 4vw, 35px);
 		bottom     : 0;
@@ -225,7 +225,7 @@ blockquote {
 	right           : 0;
 	width           : 100%;
 	height          : 100vh;
-	background-color: var(--blue);
+	background-color: var(--color-blue);
 	z-index         : 100000;
 	display         : flex;
 	flex-direction  : row;

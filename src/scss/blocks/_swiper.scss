@@ -11,7 +11,7 @@
         position: absolute;
         left    : clamp(30px, 4vw, 50px);
         top     : clamp(30px, 4vw, 50px);
-        color   : var(--white);
+        color   : var(--color-card);
     }
 
     &-prev,
@@ -19,18 +19,18 @@
         width          : 44px;
         height         : 44px;
         border-radius  : var(--radius);
-        border         : 1px solid var(--dark-gray);
+        border         : 1px solid var(--color-gray-dark);
         display        : flex;
         align-items    : center;
         justify-content: center;
         cursor         : pointer;
         transition     : .3s;
-        color          : var(--dark-gray);
+        color          : var(--color-gray-dark);
 
         &:hover {
-            background: var(--light-blue);
-            border    : 1px solid var(--light-blue);
-            color     : var(--white);
+            background: var(--color-blue-light);
+            border    : 1px solid var(--color-blue-light);
+            color     : var(--color-card);
         }
     }
 

@@ -6,20 +6,20 @@
     .navbar__menu {
 
         &--icon {
-            background     : var(--blue);
+            background     : var(--color-blue);
 
             &:before, &:after {
-                background  : var(--blue);
+                background  : var(--color-blue);
             }
         }
 
         &.open {
 
             .navbar__menu--icon {
-                background: var(--white);
+                background: var(--color-card);
 
                 &:before, &:after {
-                    background: var(--white);
+                    background: var(--color-card);
                 }
             }
         }

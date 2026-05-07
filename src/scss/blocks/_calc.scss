@@ -1,0 +1,209 @@
+.calc {
+
+    &-card {
+        width       : 100%;
+        max-width   : 1400px;
+        margin-left : auto;
+        margin-right: auto;
+    }
+
+    &-navigation {
+        position: relative;
+
+    }
+
+    input {
+        font-weight: 400;
+        width      : 120px;
+        min-width  : max-content;
+        outline    : none;
+        box-shadow : none;
+
+        &:focus {
+            outline   : none;
+            box-shadow: none;
+        }
+
+        &:not([type=radio]):not(.button) {
+            &+label {
+                color: var(--color-blue-light);
+            }
+        }
+
+        height     : 40px;
+        text-align : center;
+
+        &[type=radio].radio {
+            position: absolute;
+            top     : 0;
+            left    : 0;
+            z-index : 1;
+            width   : 120px;
+            height  : 40px;
+            opacity : 0;
+            margin  : 0;
+            cursor  : pointer;
+            border  : 1px solid var(--color-gray-dark);
+
+            &:checked {
+                &+label {
+                    background: var(--color-blue-light);
+                    border    : 1px solid var(--color-blue-light);
+                    color     : var(--color-card);
+                }
+            }
+
+            &+label {
+                position       : relative;
+                padding        : 0;
+                cursor         : pointer;
+                width          : 120px;
+                height         : 40px;
+                border         : none;
+                border-radius  : 0;
+                background     : transparent;
+                border         : 1px solid #dfdede;
+                margin-right   : 5px;
+                display        : flex;
+                align-items    : center;
+                justify-content: center;
+                text-align     : center;
+                font-size      : 14px;
+                line-height    : 14px;
+                padding        : 5px;
+            }
+        }
+
+        &:not([type=radio]):not(.button) {
+            &+label {
+                color: var(--color-blue-light);
+            }
+        }
+
+        &.button {
+            padding-top   : 0;
+            padding-bottom: 0;
+
+            &:disabled {
+                display: none;
+            }
+        }
+    }
+
+
+    &-params {
+        display       : flex;
+        flex-direction: row-reverse;
+        gap           : var(--space);
+        align-items   : center;
+
+        input[type=radio].radio {
+            position: relative;
+            border  : 1px solid #dfdede;
+
+            &:checked {
+                background: var(--color-blue-light);
+                border    : 1px solid var(--color-blue-light);
+                color     : var(--color-card);
+            }
+
+            &+label {
+                color : var(--color-blue-light);
+                border: none;
+            }
+        }
+    }
+
+
+    .calc-card .form-group input {
+        background : transparent;
+        caret-color: var(--color-blue-light);
+        border     : 1px solid #dfdede;
+
+        &:focus {
+            border-color: var(--color-blue-light);
+            outline     : none;
+        }
+    }
+
+    .calc-left-top {
+        gap: var(--space);
+
+        &-block {
+            width: 100%;
+            flex : 0 0 calc(50% - var(--space) / 2);
+        }
+
+        &-group {
+            align-items    : center;
+            justify-content: space-between;
+            gap            : var(--space);
+            width          : 100%;
+        }
+    }
+
+    .moving-tab {
+        position        : absolute;
+        // height    : 40px;
+        bottom          : 0;
+        top             : 0;
+        right           : 0;
+        left            : 0;
+        background-color: var(--color-blue-light);
+        color           : transparent;
+        text-align      : center;
+        padding         : 8px 0;
+        font-weight     : bold;
+        transition      : all 0.5s cubic-bezier(0.29, 1.42, 0.79, 1);
+        white-space     : nowrap;
+        overflow        : hidden;
+        text-overflow   : ellipsis;
+        pointer-events  : none;
+    }
+
+    &-nav {
+        // height    : 40px;
+        list-style: none;
+        padding   : 0;
+        margin    : 0;
+        flex-wrap : wrap;
+        position  : relative;
+        z-index   : 1;
+        background: transparent;
+
+        &>li {
+            display        : flex;
+            justify-content: center;
+            align-items    : center;
+            padding        : clamp(5px, 2vw, 10px) clamp(20px, 4vw, 35px);
+            flex           : 1;
+            text-align     : center;
+            height         : 100%;
+            background     : var(--color-gray);
+
+            a {
+                display        : block;
+                padding        : 10px;
+                color          : var(--color-text);
+                text-decoration: none;
+                font-weight    : bold;
+            }
+
+            &.active {
+                background: transparent;
+
+                a {
+                    color: var(--color-card);
+                }
+            }
+        }
+    }
+
+    .tab-pane {
+        display: none;
+
+        &.active {
+            display: block;
+        }
+    }
+}
