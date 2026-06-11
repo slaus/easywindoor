@@ -12,6 +12,18 @@
 
     }
 
+    .calc-left-block .input-group {
+        flex-wrap: nowrap;
+
+        .form-group {
+            width: 100%;
+
+            label.control-label {
+                width: 100% !important;
+            }
+        }
+    }
+
     input {
         font-weight: 400;
         width      : 120px;
@@ -19,36 +31,44 @@
         outline    : none;
         box-shadow : none;
 
+        @media screen and (max-width: 576px) {
+            width: 100%;
+        }
+
+        &:not(.button) {
+            height    : 40px;
+            text-align: center;
+        }
+
         &:focus {
             outline   : none;
             box-shadow: none;
         }
 
-        &:not([type=radio]):not(.button) {
+        &:not([type=radio]) {
             &+label {
-                color: var(--color-blue-light);
+                color: var(--color-orange);
             }
         }
 
-        height     : 40px;
-        text-align : center;
 
         &[type=radio].radio {
-            position: absolute;
-            top     : 0;
-            left    : 0;
-            z-index : 1;
-            width   : 120px;
-            height  : 40px;
-            opacity : 0;
-            margin  : 0;
-            cursor  : pointer;
-            border  : 1px solid var(--color-gray-dark);
+            position  : absolute;
+            top       : 0;
+            left      : 0;
+            z-index   : 1;
+            width     : 0;
+            min-width : 0;
+            min-height: 40px;
+            opacity   : 0;
+            margin    : 0;
+            cursor    : pointer;
+            border    : 1px solid var(--color-gray-dark);
 
             &:checked {
                 &+label {
-                    background: var(--color-blue-light);
-                    border    : 1px solid var(--color-blue-light);
+                    background: var(--color-orange);
+                    border    : 1px solid var(--color-orange);
                     color     : var(--color-card);
                 }
             }
@@ -58,11 +78,11 @@
                 padding        : 0;
                 cursor         : pointer;
                 width          : 120px;
-                height         : 40px;
+                min-height     : 40px;
                 border         : none;
                 border-radius  : 0;
                 background     : transparent;
-                border         : 1px solid #dfdede;
+                border         : 1px solid var(--color-gray);
                 margin-right   : 5px;
                 display        : flex;
                 align-items    : center;
@@ -71,18 +91,24 @@
                 font-size      : 14px;
                 line-height    : 14px;
                 padding        : 5px;
+                color          : var(--color-gray-dark);
+                font-weight    : 500;
+
+                @media screen and (max-width: 576px) {
+                    width: 100%;
+                }
             }
         }
 
         &:not([type=radio]):not(.button) {
             &+label {
-                color: var(--color-blue-light);
+                color      : var(--color-orange);
+                font-weight: 500;
+                line-height: 15px;
             }
         }
 
         &.button {
-            padding-top   : 0;
-            padding-bottom: 0;
 
             &:disabled {
                 display: none;
@@ -94,22 +120,29 @@
     &-params {
         display       : flex;
         flex-direction: row-reverse;
-        gap           : var(--space);
         align-items   : center;
+        gap           : 10px;
+
+        @media screen and (max-width: 576px) {
+            width          : 100%;
+            justify-content: center;
+        }
 
         input[type=radio].radio {
             position: relative;
             border  : 1px solid #dfdede;
 
             &:checked {
-                background: var(--color-blue-light);
-                border    : 1px solid var(--color-blue-light);
+                background: var(--color-orange);
+                border    : 1px solid var(--color-orange);
                 color     : var(--color-card);
             }
 
             &+label {
-                color : var(--color-blue-light);
-                border: none;
+                border     : 1px solid var(--color-gray);
+                background : var(--color-gray);
+                font-weight: 500;
+                color      : var(--color-gray-dark);
             }
         }
     }
@@ -117,17 +150,21 @@
 
     .calc-card .form-group input {
         background : transparent;
-        caret-color: var(--color-blue-light);
-        border     : 1px solid #dfdede;
+        caret-color: var(--color-orange);
+        border     : 1px solid var(--color-gray);
 
         &:focus {
-            border-color: var(--color-blue-light);
+            border-color: var(--color-orange);
             outline     : none;
         }
     }
 
-    .calc-left-top {
+    &-left {
         gap: var(--space);
+
+        @media screen and (max-width: 767px) {
+            gap: calc(var(--space) * .5);
+        }
 
         &-block {
             width: 100%;
@@ -142,6 +179,22 @@
         }
     }
 
+    &-right {
+        width: 25%;
+        flex : 0 0 25%;
+
+        @media screen and (max-width: 991px) {
+            width: 100%;
+            flex : 0 0 100%;
+        }
+
+        &-img {
+            width    : 100%;
+            max-width: 350px;
+            margin   : auto;
+        }
+    }
+
     .moving-tab {
         position        : absolute;
         // height    : 40px;
@@ -149,7 +202,7 @@
         top             : 0;
         right           : 0;
         left            : 0;
-        background-color: var(--color-blue-light);
+        background-color: var(--color-orange);
         color           : transparent;
         text-align      : center;
         padding         : 8px 0;
@@ -159,6 +212,13 @@
         overflow        : hidden;
         text-overflow   : ellipsis;
         pointer-events  : none;
+        border-radius   : var(--radius) var(--radius) 0 0;
+
+        @media screen and (max-width: 991px) {
+            width        : 100% !important;
+            transform    : translate3d(0px, 0px, 0px) !important;
+            border-radius: 0;
+        }
     }
 
     &-nav {
@@ -173,20 +233,30 @@
 
         &>li {
             display        : flex;
+            width          : 100%;
             justify-content: center;
             align-items    : center;
-            padding        : clamp(5px, 2vw, 10px) clamp(20px, 4vw, 35px);
+            padding        : clamp(5px, 2vw, 10px) clamp(5px, 4vw, 25px);
             flex           : 1;
             text-align     : center;
             height         : 100%;
             background     : var(--color-gray);
+            border-radius  : var(--radius) var(--radius) 0 0;
+            border-left    : 1px solid var(--color-gray);
+            border-right   : 1px solid var(--color-gray);
+            border-bottom  : 1px solid var(--color-card);
+
+            @media screen and (max-width: 991px) {
+                border-radius: 0;
+            }
 
             a {
                 display        : block;
-                padding        : 10px;
+                padding        : 10px 0;
                 color          : var(--color-text);
                 text-decoration: none;
                 font-weight    : bold;
+                white-space    : nowrap;
             }
 
             &.active {
@@ -205,5 +275,12 @@
         &.active {
             display: block;
         }
+    }
+
+    .small,
+    small {
+        font-size  : 14px;
+        line-height: 13px;
+        font-style : italic;
     }
 }

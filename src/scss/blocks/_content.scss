@@ -3,11 +3,11 @@
     &__grid {
 
         .content__area {
-            counter-increment: block-counter;
+            // counter-increment: block-counter;
             position         : relative;
 
             &::before {
-                content    : counter(block-counter, decimal-leading-zero);
+                // content    : counter(block-counter, decimal-leading-zero);
                 position   : absolute;
                 top        : -20px;
                 left       : -10px;
@@ -73,8 +73,55 @@
             flex: unset;
         }
 
+        .subtitle {
+            color      : var(--color-orange);
+            font-weight: 600;
+            font-size  : clamp(24px, 2vw, 30px);
+            line-height: calc(clamp(24px, 2vw, 30px) * 1.1);
+            margin-bottom: var(--space);
+
+            a {
+                color: var(--color-orange);
+
+                &:hover {
+                    color: var(--color-orange-dark);
+                }
+            }
+        }
+
         p:last-child {
             margin-bottom: 0;
+        }
+
+        b,
+        strong {
+            font-weight: 700;
+        }
+
+        a:not(.button) {
+            color: var(--color-orange);
+
+            &:hover {
+                color: var(--color-orange-dark);
+            }
+        }
+
+        table {
+            margin-top   : 20px;
+            margin-bottom: 25px;
+
+            tr {
+                border-bottom: 1px solid var(--color-gray);
+            }
+
+            th,
+            td {
+                padding: var(--padding);
+
+                @media screen and (max-width: 991px) {
+                    padding: var(--padding-y);
+                }
+            }
         }
     }
 
@@ -86,7 +133,8 @@
         overflow     : hidden;
 
         @media screen and (max-width: 991px) {
-            aspect-ratio: 16/9
+            aspect-ratio: 4/3;
+            max-height  : unset;
         }
 
         img {

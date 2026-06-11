@@ -1,7 +1,7 @@
 .error {
 
   &__wrap {
-    // background   : var(--color-blue-dark);
+    // background   : var(--color-orange-dark);
     border-radius: var(--radius);
     margin       : calc(var(--bs-gutter-x) * 0.5) auto;
     padding      : 0;
@@ -14,7 +14,7 @@
   }
   
   &__inner {
-    // background: var(--color-blue);
+    // background: var(--color-orange);
     padding   : clamp(30px, 4vw, 50px) clamp(20px, 4vw, 35px);
     color     : var(--color-card);
     height    : 100%;
@@ -36,10 +36,9 @@
       top       : 0;
       width     : 100%;
       height    : 100%;
-      // background: var(--color-blue);
-      background: linear-gradient(to bottom, #082d535d 0%, #082d53b2 50%, var(--color-blue) 100%);
+      background: linear-gradient(to bottom, rgba(0, 0, 0, .3647058824) 0, rgba(0, 0, 0, .6980392157) 50%, var(--color-text) 100%);
       display   : block;
-      opacity   : 1;
+      opacity   : .85;
       transition: all .3s ease-in-out .3s;
     }
   }
@@ -48,8 +47,9 @@
     z-index: 1;
     height: auto;
     width: 100%;
-    max-width: 800px;
-    filter: invert(100%) sepia(0) saturate(0) hue-rotate(317deg) brightness(125%) contrast(102%);
+    max-width: 340px;
+    margin-bottom: 20px;
+    // filter: invert(100%) sepia(0) saturate(0) hue-rotate(317deg) brightness(125%) contrast(102%);
   }
 
   &__img {
@@ -71,7 +71,7 @@
 
   &__title {
     z-index    : 1;
-    text-shadow: 1px 1px 1px var(--color-text);
+    color: var(--color-card);
   }
 
   &__text {
@@ -81,13 +81,13 @@
   &__btn {
     transition: all .3s ease-in-out .3s;
     z-index   : 1;
-    background: var(--color-yellow);
+    background: var(--color-orange);
   }
 
   &__link {
     transition: all .3s ease-in-out .3s;
     z-index   : 1;
-    color: var(--color-yellow);
+    color: var(--color-orange);
 
     &:hover {
       color: var(--color-card);

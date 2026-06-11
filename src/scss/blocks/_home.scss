@@ -6,10 +6,10 @@
     .navbar__menu {
 
         &--icon {
-            background     : var(--color-blue);
+            background     : var(--color-orange);
 
             &:before, &:after {
-                background  : var(--color-blue);
+                background  : var(--color-orange);
             }
         }
 

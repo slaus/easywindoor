@@ -68,12 +68,13 @@
         }
 
         &.introtext {
-            background   : var(--color-blue-light);
+            background   : var(--color-orange);
             color        : var(--color-card);
             border-radius: var(--radius);
             position     : relative;
             padding      : clamp(24px, 4vw, 40px);
             font-size    : clamp(18px, 2vw, 24px);
+            line-height: calc(clamp(16px, 2vw, 20px) * 1.4);
             height       : -webkit-fill-available;
 
             @media screen and (max-width: 991px) {
@@ -83,7 +84,7 @@
     }
 
     &__date {
-        background     : var(--color-blue-light);
+        background     : var(--color-orange);
         color          : var(--color-card);
         border-radius  : var(--radius);
         position       : absolute;
@@ -91,6 +92,7 @@
         top            : clamp(20px, 4vw, 40px);
         transform      : translateX(clamp(-10%, 4vw, -18%));
         padding        : clamp(10px, 4vw, 15px) clamp(10%, 4vw, 15%);
+        font-size: clamp(18px, 2vw, 24px);
     }
 
     &__img {

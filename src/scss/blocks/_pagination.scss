@@ -9,7 +9,7 @@
         align-items    : center;
         height         : 35px;
         min-width      : 35px;
-        border         : 1px solid var(--color-blue-light);
+        border         : 1px solid var(--color-orange);
 
         &:first-child,
         &:last-child {
@@ -26,11 +26,13 @@
         }
 
         &.active {
-            background-color: var(--color-blue-light);
-            border-color    : var(--color-blue);
+            background-color: var(--color-orange);
+            border-color    : var(--color-orange);
 
             .page-link {
-                color: var(--color-card);
+                color           : var(--color-card);
+                border-color    : var(--color-orange);
+                background-color: var(--color-orange);
             }
 
             &:hover {
@@ -41,15 +43,17 @@
         }
 
         .page-link {
-            display        : flex;
-            width          : 100%;
-            height         : 100%;
-            justify-content: center;
-            align-items    : center;
-            padding        : 0;
-            margin         : 0;
-            font-size      : 16px;
-            color          : var(--color-text);
+            display         : flex;
+            width           : 100%;
+            height          : 100%;
+            justify-content : center;
+            align-items     : center;
+            padding         : 0;
+            margin          : 0;
+            font-size       : 16px;
+            color           : var(--color-text);
+            border-color    : transparent;
+            background-color: transparent;
         }
     }
 }

@@ -34,12 +34,12 @@
     transition: all .3s ease .3s;
 
     &:hover:not(.dev):not(.active):not(div) {
-      color  : var(--color-blue-light);
+      color  : var(--color-orange);
       opacity: .85;
     }
 
     &.active {
-      color: var(--color-blue-light);
+      color: var(--color-orange);
     }
 
     &--contact {

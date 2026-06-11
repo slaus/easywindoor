@@ -20,7 +20,7 @@ try {
         }
 
         let movingTab = wizardContainer.querySelector('.moving-tab');
-        
+
         if (!movingTab) {
             movingTab = document.createElement('div');
             movingTab.className = 'moving-tab';
@@ -123,6 +123,30 @@ try {
 } catch (error) {
     console.error('Wizard script error:', error);
 }
+
+/** FAQ */
+try {
+    document.addEventListener('click', (e) => {
+        const question = e.target.closest('.faq__question');
+        if (!question) return;
+
+        const answer = question.nextElementSibling;
+        if (!answer || !answer.classList) return;
+
+        if (question.classList.contains('active')) {
+            question.classList.remove('active');
+            answer.classList.remove('open');
+        } else {
+            document.querySelectorAll('.faq__question').forEach(q => {
+                q.classList.remove('active');
+                const sibling = q.nextElementSibling;
+                if (sibling && sibling.classList) sibling.classList.remove('open');
+            });
+            question.classList.add('active');
+            answer.classList.add('open');
+        }
+    });
+} catch (error) { console.error('FAQ error:', error); }
 
 let scrollY = 0;
 
@@ -314,6 +338,19 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
+    /** Active parent */
+    const allNavItems = document.querySelectorAll('.nav-item');
+    allNavItems.forEach(function (navItem) {
+        const subwrap = navItem.querySelector('.navbar__subwrap');
+        if (subwrap) {
+            const activeChild = subwrap.querySelector('a.nav-link.active');
+            if (activeChild) {
+                const parentLink = navItem.querySelector(':scope > a.nav-link');
+                if (parentLink) parentLink.classList.add('active-parent');
+            }
+        }
+    });
+
     /** To top and Call buttons */
     const scrollTopButton = document.getElementById('scroll-top');
     const callButton = document.getElementById('call');
@@ -417,147 +454,6 @@ document.addEventListener('DOMContentLoaded', function () {
     } catch (error) {
         console.error(error);
     }
-
-    /** Calculator */
-    try {
-        // Константы
-        const doorPrice = 630;
-        const basePrice = 32;
-        const usdCoefficient = 0.8;
-        const hurricanePrice = 3.4;
-        const temperedPrice = 5;
-        const colorNormal = "#000";
-        const colorActive = "#00bcd4";
-        const colorDisabled = "#aaa";
-
-        const sqFeetInput = document.getElementById('sq_ft');
-        const windowsQtyInput = document.getElementById('windows_qty');
-        const entranceDoorsInput = document.getElementById('entrance_doors');
-        const patioDoorsInput = document.getElementById('patio_doors');
-        const totalSpan = document.getElementById('total');
-
-        function getSelectedRadioValue(name) {
-            const radios = document.querySelectorAll(`input[name="${name}"]`);
-            for (let radio of radios) {
-                if (radio.checked) {
-                    const label = radio.nextElementSibling;
-                    return {
-                        value: parseFloat(radio.value),
-                        labelText: label ? label.innerText.trim() : ''
-                    };
-                }
-            }
-            return { value: 0, labelText: '' };
-        }
-
-        function getOtherValue(id) {
-            const input = document.getElementById(id);
-            if (input && input.value) {
-                let val = parseFloat(input.value);
-                return isNaN(val) ? 0 : val;
-            }
-            return 0;
-        }
-
-        function calculatePriceRatio(totalSqFt, windowsQty, entranceDoors, patioDoors) {
-            const totalUnits = windowsQty + entranceDoors + patioDoors;
-            if (totalUnits === 0) return 1;
-            const avgArea = totalSqFt / totalUnits;
-            if (avgArea >= 6 && avgArea < 13) return 1.02;
-            if (avgArea >= 13 && avgArea < 30 && avgArea !== 20) return 1.01;
-            if (avgArea >= 31) return 1.005;
-            if (avgArea === 20) return 1;
-            return 1;
-        }
-
-        function updateTotal() {
-            const sqFeet = parseFloat(sqFeetInput?.value) || 0;
-            const windowsQty = parseInt(windowsQtyInput?.value, 10) || 0;
-            const entranceDoors = parseInt(entranceDoorsInput?.value, 10) || 0;
-            const patioDoors = parseInt(patioDoorsInput?.value, 10) || 0;
-
-            const currency = getSelectedRadioValue('currency');
-            const energy = getSelectedRadioValue('energy');
-            const color = getSelectedRadioValue('color');
-            const glazing = getSelectedRadioValue('glazing');
-            const soundproof = getSelectedRadioValue('soundproof');
-            const hurricanePercent = getOtherValue('other-1');
-            const temperedPercent = getOtherValue('other-2');
-
-            const priceRatio = calculatePriceRatio(sqFeet, windowsQty, entranceDoors, patioDoors);
-
-            let totalPrice = (priceRatio * sqFeet * basePrice) +
-                (doorPrice * (entranceDoors + patioDoors));
-            totalPrice = totalPrice * color.value;
-
-            const extrasPerSqFt = energy.value + glazing.value + soundproof.value +
-                (hurricanePercent / 100) * hurricanePrice +
-                (temperedPercent / 100) * temperedPrice;
-            totalPrice += sqFeet * extrasPerSqFt;
-
-            const currencyRate = currency.value;
-            const minPrice = Math.floor(currencyRate * 0.92 * totalPrice);
-            const maxPrice = Math.floor(currencyRate * 1.12 * totalPrice);
-            if (totalSpan) totalSpan.textContent = `${minPrice} - ${maxPrice} ${currency.labelText}`;
-        }
-
-        function updateRadioLabelsColor() {
-            const allRadios = document.querySelectorAll('.form-control.radio');
-            allRadios.forEach(radio => {
-                const label = radio.nextElementSibling;
-                if (!label) return;
-                if (radio.disabled) label.style.color = colorDisabled;
-                else if (radio.checked) label.style.color = colorActive;
-                else label.style.color = colorNormal;
-            });
-        }
-
-        function onRadioClick(event) {
-            if (event.target.type === 'radio') {
-                updateRadioLabelsColor();
-                updateTotal();
-            }
-        }
-
-        function bindEvents() {
-            const numberInputs = [sqFeetInput, windowsQtyInput, entranceDoorsInput, patioDoorsInput];
-            numberInputs.forEach(input => input?.addEventListener('input', updateTotal));
-
-            const radioGroups = ['currency', 'energy', 'color', 'glazing', 'soundproof'];
-            radioGroups.forEach(group => {
-                document.querySelectorAll(`input[name="${group}"]`).forEach(radio => {
-                    radio.addEventListener('change', updateTotal);
-                    radio.addEventListener('click', onRadioClick);
-                });
-            });
-
-            const other1 = document.getElementById('other-1');
-            const other2 = document.getElementById('other-2');
-            other1?.addEventListener('input', updateTotal);
-            other2?.addEventListener('input', updateTotal);
-
-            const tabContent = document.querySelector('.tab-content');
-            tabContent?.addEventListener('change', updateTotal);
-            tabContent?.addEventListener('input', updateTotal);
-        }
-
-        function initCalculator() {
-            const usdRadio = document.getElementById('usd');
-            if (usdRadio) usdRadio.value = usdCoefficient;
-            updateRadioLabelsColor();
-            updateTotal();
-            bindEvents();
-        }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initCalculator);
-        } else {
-            initCalculator();
-        }
-    } catch (e) {
-        console.error('Calculator init error:', e);
-    }
-
 
     /** Article sticky menu */
     try {
@@ -694,7 +590,6 @@ document.addEventListener('DOMContentLoaded', function () {
     } catch (e) {
         console.error('Article script error:', e);
     }
-
 
 
 });

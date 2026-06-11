@@ -1,21 +1,25 @@
 :root {
-    --color-card     : #ffffff;
-    --color-text     : #0e0e0e;
-    --color-gray-light: #f8f8f8;
-    --color-gray      : #ececec;
-    --color-gray-dark : #878787;
-    --color-yellow    : #feba22;
-    --color-blue-light: #1D69B7;
-    --color-blue      : #082D53;
-    --color-blue-dark : #001f3f;
+    --color-card        : #ffffff;
+    --color-text        : #1a1a1a;
+    --color-gray-light  : #f8f8f8;
+    --color-gray        : #e7e7e7;
+    --color-gray-dark   : #2a2a2a;
+    --color-yellow      : #feba22;
+    --color-blue-light  : #3f8fe0;
+    --color-blue        : #1e3a5f;
+    --color-blue-dark   : #011427;
+    --color-orange-bg   : #f7e0c1;
+    --color-orange-light: #ff952e;
+    --color-orange      : #f37b0b;
+    --color-orange-dark : #d46400;
 
-    --radius: 20px;
-    --shadow: -8px 0 15px -5px rgba(0, 0, 0, 0.25);
-    --move: 100px;
-    --padding-x: clamp(20px, 4vw, 35px);
-    --padding-y: clamp(4px, 2vw, 12px);
-    --padding: var(--padding-y) var(--padding-x);
-    --space: clamp(15px, 3vw, 25px);
+    --radius    : 20px;
+    --shadow    : -8px 0 15px -5px rgba(0, 0, 0, 0.25);
+    --move      : 100px;
+    --padding-x : clamp(20px, 4vw, 35px);
+    --padding-y : clamp(4px, 2vw, 12px);
+    --padding   : var(--padding-y) var(--padding-x);
+    --space     : clamp(15px, 3vw, 25px);
     --transition: all .3s ease .3s;
-    --shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    --shadow    : 0 4px 10px rgba(0, 0, 0, 0.2);
 }

@@ -28,8 +28,8 @@
         color          : var(--color-gray-dark);
 
         &:hover {
-            background: var(--color-blue-light);
-            border    : 1px solid var(--color-blue-light);
+            background: var(--color-orange);
+            border    : 1px solid var(--color-orange);
             color     : var(--color-card);
         }
     }
@@ -68,6 +68,9 @@
         @media screen and (max-width: 1199px) {
             aspect-ratio: 16/9;
             width: 100% !important;
+        }
+        @media screen and (max-width: 991px) {
+            aspect-ratio: 4/3;
         }
 
         img {

@@ -66,7 +66,7 @@
             display   : block;
             width     : 3px;
             height    : 100%;
-            background: var(--color-blue-light);
+            background: var(--color-orange);
             position  : absolute;
             left      : 0;
             top       : 0;
@@ -90,7 +90,7 @@
         font-weight: 300;
 
         &:hover {
-            color: var(--color-blue-light);
+            color: var(--color-orange);
         }
     }
 
